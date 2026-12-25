@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Graduate OS research workbench",
+    "description": "A Chinese research workbench for graduate students: one project store for projects, research questions, tasks, module reports, decisions, outcomes, and reviews. It integrates the AI group meeting simulator, the research bottleneck triage room, the AI topic argument committee, and the academic idea collision room, and supports uploading a document for module-role analysis. Open it from \"Graduate OS\" at the foot of the sidebar; data is stored in the workspace under .grad-os/graduate-os."
+  }
+}

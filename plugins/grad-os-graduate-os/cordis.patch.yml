@@ -1,0 +1,5 @@
+- insert:
+    - id: graduate-os
+      name: '@grad-os/graduate-os'
+      config:
+        dataDir: .grad-os/graduate-os

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Graduate OS 图标">
+  <defs>
+    <linearGradient id="gos-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2545"/>
+      <stop offset="0.6" stop-color="#123a5a"/>
+      <stop offset="1" stop-color="#0f4c5c"/>
+    </linearGradient>
+    <linearGradient id="gos-teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5eead4"/>
+      <stop offset="1" stop-color="#13a89e"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#gos-bg)"/>
+  <path d="M18 40c-3.4 0-6-2.7-6-6 0-3.1 2.3-5.7 5.3-6 .5-5.6 5.2-10 10.9-10 4.4 0 8.1 2.6 9.8 6.4 1-.5 2.1-.8 3.2-.8 4 0 7.3 3.3 7.3 7.3 0 4-3.2 7.2-7.1 7.3" fill="none" stroke="#f7f3ea" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="26" cy="24" r="2.4" fill="#5eead4"/>
+  <circle cx="38" cy="20" r="2.4" fill="#5eead4"/>
+  <circle cx="43" cy="31" r="2.4" fill="#5eead4"/>
+  <circle cx="31" cy="35" r="2.4" fill="#f7f3ea"/>
+  <path d="M27.8 25.2 36.5 21M39.8 22.2 42.2 28.7M41.2 32.8 33.2 34.3M28.8 33.2 26.9 26.4" fill="none" stroke="#5eead4" stroke-width="1.7" stroke-linecap="round" opacity="0.9"/>
+  <path d="M20 48h24" stroke="#0f766e" stroke-width="2.4" stroke-linecap="round" opacity="0.9"/>
+</svg>

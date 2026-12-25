@@ -1,0 +1,16 @@
+- insert:
+    - id: mcp-literature-local
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: literature
+        transport: stdio
+        command: '<dsh-executable>'
+        args:
+          - '<workspace>\grad-os-literature-mcp\server.cjs'
+        env:
+          ELECTRON_RUN_AS_NODE: '1'
+          LITERATURE_LIBRARY_PATH: '<workspace>\.grad-os\literature\library.json'
+          ZOTERO_API_BASE: 'http://127.0.0.1:23119/api/users/0'
+        cwd: '<workspace>'
+        toolCallTimeoutMs: 120000
+        failOnStartupError: false

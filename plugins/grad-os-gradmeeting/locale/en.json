@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "AI group meeting simulator",
+    "description": "A research-training workbench that simulates a graduate group meeting with four AI roles: a strict supervisor, a research-method expert, a paper reviewer, and a peer. Ask one question at a time, answer it, receive follow-up probes, and generate an eight-section debrief that separates original material, AI questions, your answers, and AI advice. Open it from \"AI组会模拟室\" at the foot of the sidebar; records are stored in the workspace under .grad-os/gradmeeting."
+  }
+}
